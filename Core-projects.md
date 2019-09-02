@@ -1,5 +1,3 @@
-# Core projects
-
 ## CIM15: Common Information Model
 CIM is an international standard developed to serve as a data model for the exchange of electric power systems' information within a network. It comprises the following standards: IEC62325, IEC61968, and IEC61970.
 
