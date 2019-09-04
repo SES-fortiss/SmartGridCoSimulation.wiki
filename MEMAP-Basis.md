@@ -2,7 +2,7 @@ The MEMAP Basis define the actors, behaviors, and messages that allow the simula
 
 ## Optimization criteria:
 * Cost
-* CO2 Emissions
+Note: CO2 Emissions will be added as criteria, but it is not this version.
 
 ## Simulation modes
 * MEMAP on: Enables building coordination and group optimization
