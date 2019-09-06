@@ -1,9 +1,9 @@
 MEMAP Planning tool is a java application that allow users to design a simulation topology, described as a set of Energy Management Systems (EMS), aggregated devices, and parameters. The created scenarios can be stored, load and simulated. When the simulation is run from the Planning tool, it displays a results window, where users can select and overlay different series of data.
 
-![MEMAP Planning Tool](https://raw.githubusercontent.com/wiki/SES-fortiss/SmartGridCoSimulation/resources/v3_DarkModeOnOff.png)
+![MEMAP Planning Tool](https://raw.githubusercontent.com/wiki/SES-fortiss/SmartGridCoSimulation/resources/gui_images/v3_DarkModeOnOff.png)
 
 # MEMAP Main Screen
-![MEMAP Planning Tool](https://raw.githubusercontent.com/wiki/SES-fortiss/SmartGridCoSimulation/resources/v3_mainScreen.png)
+![MEMAP Planning Tool](https://raw.githubusercontent.com/wiki/SES-fortiss/SmartGridCoSimulation/resources/gui_images/v3_mainScreen.png)
 
 The following actions are possible
 * Add a building to the topology: Drag the EMS icon from the panel on the left to the layout area. Then complete the building information in _Building information_ panel on the right.
@@ -24,7 +24,7 @@ The following devices can be added as building components
 # Control Panel
 When the user clicks on the "Start simulation" button, this window emerges. Here one can configure all the parameters to be simulated.
 
-![MEMAP Planning Tool](https://raw.githubusercontent.com/wiki/SES-fortiss/SmartGridCoSimulation/resources/v3_controlPanel.PNG)
+![MEMAP Planning Tool](https://raw.githubusercontent.com/wiki/SES-fortiss/SmartGridCoSimulation/resources/gui_images/v3_controlPanel.PNG)
 
 ## Parameters
 
@@ -45,11 +45,11 @@ Not integrated with [MEMAP Basis](https://github.com/SES-fortiss/SmartGridCoSimu
 
 # Progress panel
 While a simulation is executed, this window offers information on its progress.
-![MEMAP Planning Tool](https://raw.githubusercontent.com/wiki/SES-fortiss/SmartGridCoSimulation/resources/v3_progressPanel.PNG)
+![MEMAP Planning Tool](https://raw.githubusercontent.com/wiki/SES-fortiss/SmartGridCoSimulation/resources/gui_images/v3_progressPanel.PNG)
 
 # Results screen
 When the simulation is completed, MEMAP stores the results in the directory where the executable file is, and opens a window where the user can select one or multiple data series to be plotted. 
 
-![MEMAP Planning Tool](https://raw.githubusercontent.com/wiki/SES-fortiss/SmartGridCoSimulation/resources/v3_resultsScreen.PNG)
+![MEMAP Planning Tool](https://raw.githubusercontent.com/wiki/SES-fortiss/SmartGridCoSimulation/resources/gui_images/v3_resultsScreen.PNG)
 
 
